@@ -1,279 +1,190 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roomdoku 개인정보 처리방침 / Privacy Policy</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · Roomdoku</title>
+  <meta name="description" content="Roomdoku privacy policy — what we collect, how it's used, and which third-party services are involved." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#f5f3ef" />
+  <link rel="canonical" href="https://roomdoku.com/privacy.html" />
+  <link rel="icon" type="image/png" href="https://roomdoku.com/assets/chrome/app_icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
-      background: #f5f3ef;
-      color: #1a1a1a;
-      line-height: 1.8;
-    }
-    header {
-      background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
-      color: #f5f3ef;
-      padding: 48px 24px 36px;
-      text-align: center;
-    }
-    header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.5px; }
-    header p  { font-size: 0.95rem; opacity: 0.75; }
-    .lang-switch {
-      display: flex; justify-content: center; gap: 12px;
-      padding: 16px; background: #1a1a1a;
-    }
-    .lang-switch button {
-      padding: 8px 20px; border: 2px solid rgba(245,243,239,0.4);
-      border-radius: 20px; background: transparent; color: #f5f3ef;
-      cursor: pointer; font-size: 0.9rem; transition: all 0.2s;
-    }
-    .lang-switch button.active,
-    .lang-switch button:hover {
-      background: #d7263d; color: #f5f3ef; border-color: #d7263d; font-weight: 600;
-    }
-    .container {
-      max-width: 800px; margin: 40px auto; padding: 0 24px 60px;
-    }
-    .card {
-      background: white; border-radius: 16px; padding: 40px;
-      box-shadow: 0 2px 16px rgba(0,0,0,0.08); margin-bottom: 20px;
-    }
-    h2 {
-      font-size: 1.2rem; font-weight: 700; color: #1a1a1a;
-      margin: 32px 0 12px; padding-bottom: 8px;
-      border-bottom: 2px solid #d7263d;
-    }
-    h2:first-child { margin-top: 0; }
-    p { margin-bottom: 12px; font-size: 0.97rem; }
-    ul { padding-left: 20px; margin-bottom: 12px; }
-    ul li { margin-bottom: 6px; font-size: 0.97rem; }
-    .highlight {
-      background: #fdecef; border-left: 4px solid #d7263d;
-      padding: 14px 18px; border-radius: 0 8px 8px 0;
-      margin: 16px 0; font-size: 0.95rem;
-    }
-    .updated {
-      text-align: center; font-size: 0.85rem; color: #6b6b6b;
-      margin-top: 32px;
-    }
-    .contact-box {
-      background: #fafafa; border: 1px solid #e3e3e3;
-      border-radius: 12px; padding: 20px 24px; margin-top: 16px;
-    }
-    .contact-box a { color: #d7263d; text-decoration: none; font-weight: 600; }
-
-    /* Language sections */
-    [data-lang] { display: none; }
-    [data-lang].active { display: block; }
+    html, body { margin: 0; padding: 0; background: #f5f3ef; color: #17151a; font-family: 'Inter', 'Noto Sans KR', system-ui, sans-serif; line-height: 1.55; }
+    * { box-sizing: border-box; }
+    a { color: #d42b1d; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+    .crumb { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2px; color: #d42b1d; font-weight: 700; text-transform: uppercase; }
+    .crumb a { color: rgba(23,21,26,0.6); text-decoration: none; }
+    h1 { font-family: 'Space Grotesk', 'Noto Sans KR', sans-serif; font-size: 44px; letter-spacing: -1.5px; line-height: 1.05; margin: 14px 0 8px; }
+    h2 { font-family: 'Space Grotesk', 'Noto Sans KR', sans-serif; font-size: 18px; letter-spacing: -0.3px; margin: 28px 0 8px; font-weight: 700; }
+    .effective { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: rgba(23,21,26,0.6); letter-spacing: 1px; margin-bottom: 32px; }
+    .switch { display: inline-flex; gap: 0; border: 1px solid rgba(23,21,26,0.15); margin: 24px 0 32px; }
+    .switch a { padding: 8px 18px; text-decoration: none; color: #17151a; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+    .switch a.on { background: #17151a; color: #f5f3ef; }
+    .lang { display: none; }
+    .lang.on { display: block; }
+    p { margin: 8px 0 14px; color: rgba(23,21,26,0.85); }
+    li { margin: 6px 0; color: rgba(23,21,26,0.85); }
+    ul { padding-left: 20px; }
+    .footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(23,21,26,0.1); font-family: 'JetBrains Mono', monospace; font-size: 11px; color: rgba(23,21,26,0.5); letter-spacing: 1px; }
   </style>
 </head>
 <body>
+  <main>
+    <div class="crumb"><a href="https://roomdoku.com/">← ROOMDOKU</a> · PRIVACY</div>
 
-<header>
-  <h1>🔍 Roomdoku</h1>
-  <p>개인정보 처리방침 &nbsp;/&nbsp; Privacy Policy</p>
-</header>
-
-<div class="lang-switch">
-  <button class="active" onclick="setLang('ko')">한국어</button>
-  <button onclick="setLang('en')">English</button>
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     KOREAN
-═══════════════════════════════════════════════════════════ -->
-<div data-lang="ko" class="active">
-<div class="container">
-  <div class="card">
-
-    <h2>1. 개요</h2>
-    <p>Roomdoku(이하 "앱")는 용의자 배치 기반의 논리 퍼즐 게임입니다. 본 방침은 앱이 수집하는 정보, 사용 목적, 보관 및 보호 방법, 그리고 이용자의 권리를 설명합니다.</p>
-    <div class="highlight">본 앱은 이름·주민등록번호·이메일·전화번호·위치 등 개인을 직접 식별하는 정보를 수집하지 않습니다. 계정은 기기당 익명 ID 기반으로 생성됩니다.</div>
-
-    <h2>2. 수집하는 정보</h2>
-    <p><strong>앱이 수집·처리하는 정보:</strong></p>
-    <ul>
-      <li><strong>익명 사용자 ID</strong> — Firebase 익명 인증이 자동 발급하는 고유 식별자. 이름·이메일 등과 연결되지 않습니다.</li>
-      <li><strong>닉네임</strong> — 이용자가 직접 입력·수정하는 표시명. 랭킹 및 팀 화면에 공개됩니다.</li>
-      <li><strong>게임 진행 데이터</strong> — 해결한 퍼즐 ID, 최고 기록 시간, 사용한 힌트 수, 시도 횟수, 완료 시각.</li>
-      <li><strong>연속 플레이(Streak) 데이터</strong> — 현재 연속 일수, 최장 연속 일수, 마지막 해결 날짜.</li>
-      <li><strong>힌트 보유/구매 현황</strong> — 힌트 보유 수량, 광고 제거 구매 여부.</li>
-      <li><strong>랭킹 점수</strong> — 일간·월간 리더보드의 누적 소요 시간 및 해결 횟수. 공개 랭킹에 닉네임과 함께 표시됩니다.</li>
-      <li><strong>팀·친구 데이터</strong> — 가입한 팀 ID, 팀 일간 기여 점수, 친구 코드 및 친구 관계.</li>
-      <li><strong>미션 진행 데이터</strong> — 일간·주간 미션 달성 및 보상 수령 현황.</li>
-      <li><strong>푸시 알림 토큰</strong> — Firebase Cloud Messaging 등록 토큰(미션 알림 수신 시). 이용자가 푸시 알림을 비활성화하면 저장하지 않습니다.</li>
-      <li><strong>앱 사용 통계 및 충돌 보고</strong> — Firebase Analytics/Crashlytics를 통해 익명 집계되는 기기 모델·OS 버전·충돌 스택 등.</li>
-      <li><strong>광고 관련 데이터</strong> — Google AdMob이 처리하는 광고 ID 등(광고 제거를 구매하지 않은 경우).</li>
-    </ul>
-    <p><strong>수집하지 않는 정보:</strong></p>
-    <ul>
-      <li>이름·주민등록번호·여권번호 등 신원 정보</li>
-      <li>이메일 주소, 전화번호, 주소</li>
-      <li>위치(GPS) 정보</li>
-      <li>연락처, 사진, 카메라, 마이크, 건강 데이터</li>
-    </ul>
-
-    <h2>3. 수집 목적 및 이용</h2>
-    <ul>
-      <li>퍼즐 해결 진행도의 기기 간 동기화 및 재설치 시 복원</li>
-      <li>일간·월간 리더보드, 팀 랭킹, 친구 기능 제공</li>
-      <li>미션 달성·보상 지급 및 푸시 알림 전송</li>
-      <li>인앱 구매(힌트·광고 제거) 처리 및 복원</li>
-      <li>앱 품질 개선(충돌 분석, 기능 사용 빈도 집계)</li>
-      <li>악용 방지(부정 점수 차단, 부적절한 닉네임 신고 대응)</li>
-    </ul>
-
-    <h2>4. 제3자 서비스 및 데이터 공유</h2>
-    <p>앱은 서비스 제공을 위해 다음 제3자 서비스를 사용하며, 각 서비스의 개인정보 처리방침이 함께 적용됩니다.</p>
-    <ul>
-      <li><strong>Firebase (Google LLC)</strong> — 익명 인증, Cloud Firestore(데이터 저장), Cloud Messaging(푸시), Analytics, Crashlytics</li>
-      <li><strong>Google AdMob</strong> — 배너 및 전면 광고 표시(광고 제거 미구매 이용자 대상)</li>
-      <li><strong>Google Play Billing / Apple In-App Purchase</strong> — 인앱 결제 처리 및 영수증 검증</li>
-    </ul>
-    <p>개인 식별 정보를 제3자에게 판매하지 않습니다. 닉네임과 랭킹 점수는 앱의 공개 리더보드 특성상 다른 이용자에게 표시됩니다.</p>
-
-    <h2>5. 데이터 보관 및 삭제</h2>
-    <ul>
-      <li>앱 내부 진행도는 기기 로컬(Hive) 및 Firestore의 <code>users/{익명ID}</code> 문서에 저장됩니다.</li>
-      <li>앱을 삭제하면 기기 내 로컬 데이터는 사라지지만, 익명 ID는 재설치 후에도 복원되지 않으므로 서버 문서는 연결이 끊긴 채 남을 수 있습니다.</li>
-      <li>일간 랭킹 문서는 서비스 운영상 해당 일자가 지나면 자동으로 표시되지 않으며, 월간 랭킹은 월 단위로 회전합니다.</li>
-      <li>Firebase Analytics/Crashlytics에서 수집한 익명 통계는 Google의 기본 보관 정책(최대 14개월)을 따릅니다.</li>
-      <li>계정 삭제(익명 ID에 연결된 모든 문서 삭제)를 요청하시려면 아래 연락처로 해당 ID 또는 닉네임과 함께 요청 주시기 바랍니다.</li>
-    </ul>
-
-    <h2>6. 권한 안내</h2>
-    <ul>
-      <li><strong>네트워크</strong> — Firebase 동기화, 광고 표시, 인앱 결제 처리에 사용됩니다.</li>
-      <li><strong>알림</strong> — 미션 및 일일 이벤트 알림에 사용됩니다. 기기 설정 또는 앱 내 설정에서 언제든 비활성화할 수 있습니다.</li>
-    </ul>
-    <p>앱은 카메라·마이크·위치·연락처·사진 등 민감 권한을 요청하지 않습니다.</p>
-
-    <h2>7. 아동 개인정보 보호</h2>
-    <p>본 앱은 만 13세(미국 COPPA 기준) 또는 만 14세(대한민국 기준) 미만 아동을 주 대상으로 하지 않으며, 해당 연령의 개인정보를 의도적으로 수집하지 않습니다. 법정대리인의 동의 없이 해당 연령 아동의 정보가 수집된 것을 인지한 경우 즉시 삭제합니다.</p>
-
-    <h2>8. 이용자의 권리</h2>
-    <ul>
-      <li>앱 내 설정에서 닉네임·푸시 알림·광고 제거 상태를 확인·변경할 수 있습니다.</li>
-      <li>데이터 열람·정정·삭제를 요청하실 수 있으며, 서버 기록 삭제는 문의 이메일로 요청 주시면 영업일 기준 30일 이내 처리합니다.</li>
-      <li>개인정보 처리에 관한 민원·불만은 개인정보보호위원회(privacy.go.kr) 또는 한국인터넷진흥원(privacy.kisa.or.kr)에 신청하실 수 있습니다.</li>
-    </ul>
-
-    <h2>9. 방침 변경</h2>
-    <p>본 처리방침이 변경될 경우 앱 내 공지 또는 본 페이지를 통해 사전에 안내드립니다. 변경 이후에도 서비스를 계속 이용하시면 변경된 방침에 동의한 것으로 간주합니다.</p>
-
-    <h2>10. 문의</h2>
-    <div class="contact-box">
-      <p>개인정보 처리와 관련된 문의, 열람·삭제 요청은 아래로 연락 주시기 바랍니다.</p>
-      <p>이메일: <a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a></p>
+    <div class="switch" id="switch">
+      <a href="#en" data-lang="en" class="on">EN</a>
+      <a href="#ko" data-lang="ko">KO</a>
     </div>
 
-    <p class="updated">시행일: 2026년 4월 24일 &nbsp;|&nbsp; 최종 수정: 2026년 4월 24일</p>
-  </div>
-</div>
-</div>
+    <!-- ======================== ENGLISH ======================== -->
+    <section class="lang on" data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p>Roomdoku respects your privacy. This policy explains what the app collects, why, who processes it, and the choices you have.</p>
+      <div class="effective">Effective date: 2026-11-30</div>
+      <h2>1. Information we collect</h2>
+      <p>Account: when you first open the app, it creates an anonymous account (Firebase Authentication) so your progress can be saved. If you sign in with Google or Apple, that provider shares your account identifier, email address and name with Firebase Authentication so you can restore the same account on another device.</p>
+      <p>Stored in our cloud database (Google Cloud Firestore):</p>
+      <ul>
+        <li>Profile: nickname, friend code, puzzles solved, hint balance, purchase status (such as Remove Ads), app language, and when you were last active</li>
+        <li>Progress: solved puzzles, solve times, hints used, and mission progress</li>
+        <li>Social features you use: ranking entries, team name and membership, team chat messages, friends, friend requests and nudges, and users you blocked</li>
+        <li>Reports you file about chat messages (the reported text, the reason and the time)</li>
+        <li>Your push notification token, if you turn notifications on</li>
+      </ul>
+      <p>Crash reports: Firebase Crashlytics receives crash and error reports (device model, OS version, app version, stack traces and an installation identifier) so we can fix bugs.</p>
+      <p>Ads: the free version shows ads from Google AdMob. Ad requests are marked child-directed with a G content rating, so ads are not personalized. AdMob may still process device information such as IP address and device model to deliver and measure ads and to prevent fraud.</p>
+      <p>Purchases: in-app purchases are handled by Google Play or the App Store. We receive the purchase result, never your payment details.</p>
+      <p>We do not use analytics or ad-tracking SDKs, and we do not track you across other companies' apps or websites.</p>
+      <h2>2. What other players can see</h2>
+      <p>Your nickname, friend code, puzzles solved, last active time, team, ranking entries and team chat messages are visible to other players. Do not put personal information in your nickname or in chat.</p>
+      <h2>3. How we use information</h2>
+      <ul>
+        <li>To save, sync and restore your progress</li>
+        <li>To run rankings, teams, team chat and friends</li>
+        <li>To send the notifications you turned on</li>
+        <li>To review reports and keep team chat safe</li>
+        <li>To fix crashes and keep the app running</li>
+        <li>To show ads in the free version and restore purchases</li>
+        <li>To credit creators in our creator program (referral attribution and purchase checks, section 5)</li>
+      </ul>
+      <h2>4. Service providers</h2>
+      <ul>
+        <li>Google Firebase (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging, Crashlytics): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+        <li>Google Play / Apple App Store: purchases and sign-in</li>
+        <li>BlueTag Partners (run by BlueTag, the same company): the creator program</li>
+      </ul>
+      <p>Data is stored on Google Cloud servers, which may be located outside your country. We do not sell personal information.</p>
+      <h2>5. Creator program (BlueTag Partners)</h2>
+      <p>If you install Roomdoku from a creator's link, open such a link, or enter a creator code, we record which creator referred you so that the creator can be paid a share of your later purchases. This is handled by BlueTag Partners, a creator program run by BlueTag (the company that makes Roomdoku), using:</p>
+      <ul>
+        <li>Install ID: a random value created when you first open the app, not linked to your account. The app sends it each time it starts so the 7-day window for entering a code can be applied, and it is stored with a hashed IP address (changing daily) to prevent abuse.</li>
+        <li>Install source: on Android, the install referrer reported by Google Play</li>
+        <li>The creator code you entered or opened through a link</li>
+        <li>Purchase records of installs that support a creator: order number, product and amount. BlueTag Partners only records purchases it has confirmed with Google Play or the App Store; for that, purchases carry a hash of the install ID (Android) or the install ID (iOS).</li>
+        <li>A hash of the device identifier: a hashed Android ID (ANDROID_ID), used so that the code reward is given once per device. The original value is never sent.</li>
+      </ul>
+      <p>Creators only see totals, never individual players. Entering a code is optional and never changes prices. Uninstalling the app or clearing its data creates a new install ID. Commission records needed to pay creators and to file taxes are kept for the period required by law (5 years).</p>
+      <h2>6. Retention and deletion</h2>
+      <p>We keep your data while your account exists. You can delete your account at any time from the profile editor (Edit Profile → Delete account). This removes your profile, progress, missions, friends, friend requests, team membership and block list. Messages you posted in team chat and past ranking entries can remain under your nickname, so delete chat messages yourself (long-press a message → Delete message) or email us to remove them. Crashlytics keeps crash reports for up to 90 days.</p>
+      <h2>7. Children</h2>
+      <p>The app is suitable for all ages. Ads are requested as child-directed, and we do not knowingly collect more information from children than described here. If you find that a child shared personal information in chat, contact us and we will remove it.</p>
+      <h2>8. Your rights</h2>
+      <p>You can view and change your nickname in the app, delete your account at any time, and turn notifications off in Settings. For other requests (access, deletion, objection), email <a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a>.</p>
+      <h2>9. Contact</h2>
+      <p><a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a></p>
+      <h2>10. Changes</h2>
+      <p>We update this policy when the app changes and announce material changes in the app or in store release notes.</p>
+    </section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     ENGLISH
-═══════════════════════════════════════════════════════════ -->
-<div data-lang="en">
-<div class="container">
-  <div class="card">
+    <!-- ======================== KOREAN ======================== -->
+    <section class="lang" data-lang="ko">
+      <h1>개인정보처리방침</h1>
+      <p>Roomdoku은 이용자의 개인정보를 소중히 다룹니다. 이 방침은 앱이 어떤 정보를 수집하고, 왜 사용하며, 누가 처리하는지, 이용자가 무엇을 선택할 수 있는지 설명합니다.</p>
+      <div class="effective">시행일: 2026-11-30</div>
+      <h2>1. 수집하는 정보</h2>
+      <p>계정: 앱을 처음 열면 진행 상황을 저장하기 위해 익명 계정(Firebase Authentication)이 만들어집니다. Google 또는 Apple로 로그인하면, 다른 기기에서 같은 계정을 복구할 수 있도록 해당 서비스가 계정 식별자와 이메일 주소·이름을 Firebase Authentication에 전달합니다.</p>
+      <p>클라우드 데이터베이스(Google Cloud Firestore)에 저장되는 정보:</p>
+      <ul>
+        <li>프로필: 닉네임, 친구 코드, 푼 퍼즐 수, 보유 힌트, 구매 상태(광고 제거 등), 앱 언어, 마지막 접속 시각</li>
+        <li>진행 기록: 푼 퍼즐, 풀이 시간, 사용한 힌트, 미션 진행 상황</li>
+        <li>이용하는 소셜 기능: 랭킹 기록, 팀 이름과 소속, 팀 채팅 메시지, 친구·친구 요청·찌르기, 차단한 사용자</li>
+        <li>채팅 메시지 신고 내용(신고한 메시지, 사유, 시각)</li>
+        <li>알림을 켠 경우 푸시 알림 토큰</li>
+      </ul>
+      <p>오류 보고: 버그를 고치기 위해 Firebase Crashlytics가 비정상 종료와 오류 정보(기기 모델, OS 버전, 앱 버전, 오류 위치, 설치 식별자)를 받습니다.</p>
+      <p>광고: 무료 버전은 Google AdMob 광고를 표시합니다. 광고 요청은 아동 대상·G 등급으로 표시되어 맞춤형 광고가 나오지 않습니다. 다만 AdMob은 광고 제공·측정과 부정 방지를 위해 IP 주소, 기기 모델 같은 기기 정보를 처리할 수 있습니다.</p>
+      <p>구매: 앱 내 구매는 Google Play 또는 App Store가 처리합니다. 개발자는 구매 결과만 받으며 결제 수단 정보는 받지 않습니다.</p>
+      <p>분석 도구나 광고 추적 SDK는 쓰지 않으며, 다른 회사의 앱이나 웹사이트에 걸쳐 이용자를 추적하지 않습니다.</p>
+      <h2>2. 다른 플레이어에게 보이는 정보</h2>
+      <p>닉네임, 친구 코드, 푼 퍼즐 수, 마지막 접속 시각, 소속 팀, 랭킹 기록, 팀 채팅 메시지는 다른 플레이어에게 보입니다. 닉네임이나 채팅에 개인정보를 쓰지 마세요.</p>
+      <h2>3. 이용 목적</h2>
+      <ul>
+        <li>진행 상황 저장·동기화·복구</li>
+        <li>랭킹, 팀, 팀 채팅, 친구 기능 운영</li>
+        <li>이용자가 켠 알림 발송</li>
+        <li>신고 검토와 팀 채팅 안전 관리</li>
+        <li>비정상 종료 수정과 서비스 유지</li>
+        <li>무료 버전 광고 표시와 구매 복원</li>
+        <li>크리에이터 제휴 성과 집계(추천 귀속과 결제 확인, 5항)</li>
+      </ul>
+      <h2>4. 처리를 맡기는 서비스</h2>
+      <ul>
+        <li>Google Firebase(인증, Cloud Firestore, Cloud Functions, 클라우드 메시징, Crashlytics): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+        <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+        <li>Google Play / Apple App Store: 구매와 로그인 처리</li>
+        <li>블루태그 파트너스(같은 회사인 블루태그가 운영): 크리에이터 제휴 성과 집계</li>
+      </ul>
+      <p>데이터는 Google Cloud 서버에 저장되며, 서버는 이용자의 국가 밖에 있을 수 있습니다. 개인정보를 판매하지 않습니다.</p>
+      <h2>5. 크리에이터 제휴 성과 집계(블루태그 파트너스)</h2>
+      <p>크리에이터 링크로 Roomdoku를 설치하거나 그 링크를 열거나 크리에이터 코드를 입력하면, 이후 결제 금액의 일부를 그 크리에이터에게 지급하기 위해 어떤 크리에이터의 추천인지 기록합니다. 이 일은 Roomdoku 운영사인 블루태그가 운영하는 크리에이터 제휴 프로그램(블루태그 파트너스)이 처리하며, 다음 정보를 씁니다.</p>
+      <ul>
+        <li>설치 ID: 앱을 처음 열 때 만드는 무작위 값이며 계정과 연결하지 않습니다. 코드 입력 기간(처음 실행 후 7일)을 정하려고 앱을 열 때마다 보내며, 남용을 막기 위해 IP 주소를 변환한 값(날마다 바뀜)과 함께 기록됩니다.</li>
+        <li>설치 경로: Android에서 Google Play가 알려 주는 설치 경로(Install Referrer)</li>
+        <li>입력하거나 링크로 연 크리에이터 코드</li>
+        <li>결제 내역: 크리에이터를 응원하는 설치의 주문 번호, 상품, 금액. 블루태그 파트너스가 Google Play·App Store에 직접 확인한 결제만 기록하며, 이를 위해 결제에 설치 ID를 변환한 값(Android) 또는 설치 ID(iOS)를 함께 싣습니다.</li>
+        <li>기기 식별값의 해시: Android 기기 ID(ANDROID_ID)를 변환한 값으로, 코드 입력 보상을 기기당 한 번만 주는 데 씁니다. 원래 값은 보내지 않습니다.</li>
+      </ul>
+      <p>크리에이터에게는 합계만 보이고 개별 이용자 정보는 보이지 않습니다. 코드 입력은 선택 사항이며 가격에는 영향을 주지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 새 설치 ID가 만들어집니다. 크리에이터 정산과 세무 신고에 필요한 수수료 기록은 관련 법령이 정한 기간(5년) 동안 보관합니다.</p>
+      <h2>6. 보관과 삭제</h2>
+      <p>데이터는 계정이 있는 동안 보관됩니다. 프로필 편집 화면에서 언제든 계정을 삭제할 수 있습니다(프로필 편집 → 계정 삭제). 삭제하면 프로필, 진행 기록, 미션, 친구, 친구 요청, 팀 소속, 차단 목록이 지워집니다. 팀 채팅에 올린 메시지와 지난 랭킹 기록은 닉네임과 함께 남을 수 있으니, 채팅 메시지는 직접 삭제하거나(메시지 길게 누르기 → 메시지 삭제) 이메일로 삭제를 요청해 주세요. Crashlytics 오류 보고는 최대 90일간 보관됩니다.</p>
+      <h2>7. 아동</h2>
+      <p>이 앱은 모든 연령이 이용할 수 있습니다. 광고는 아동 대상으로 요청하며, 이 방침에 적힌 것 이상의 정보를 아동에게서 일부러 수집하지 않습니다. 아동이 채팅에 개인정보를 올린 것을 발견하면 알려 주세요. 삭제하겠습니다.</p>
+      <h2>8. 이용자의 권리</h2>
+      <p>닉네임은 앱에서 직접 확인하고 고칠 수 있고, 계정은 언제든 삭제할 수 있으며, 알림은 설정에서 끌 수 있습니다. 그 밖의 열람·삭제·처리 정지 요청은 <a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a> 로 보내 주세요.</p>
+      <h2>9. 문의</h2>
+      <p><a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a></p>
+      <h2>10. 방침 변경</h2>
+      <p>앱이 바뀌면 이 방침을 고치며, 중요한 변경은 앱 안 공지나 스토어 업데이트 설명으로 알립니다.</p>
+    </section>
 
-    <h2>1. Overview</h2>
-    <p>Roomdoku ("the App") is a logic puzzle game in which players place suspects to solve cases. This policy explains what information the App collects, how it is used, how it is stored and protected, and what rights users have.</p>
-    <div class="highlight">The App does not collect information that directly identifies you, such as your name, national ID, email, phone number, or location. Each account is created from a device-scoped anonymous ID.</div>
+    <div class="footer">© 2026 BLUETAG STUDIO · ROOMDOKU</div>
+  </main>
 
-    <h2>2. Information We Collect</h2>
-    <p><strong>Information the App collects and processes:</strong></p>
-    <ul>
-      <li><strong>Anonymous user ID</strong> — A unique identifier issued automatically by Firebase Anonymous Authentication. It is not linked to your name or email.</li>
-      <li><strong>Nickname</strong> — A display name you choose and can change. It is visible to others on leaderboards and in teams.</li>
-      <li><strong>Gameplay data</strong> — IDs of solved puzzles, best completion times, hints used, attempts, and completion timestamps.</li>
-      <li><strong>Streak data</strong> — Current streak, longest streak, and last solve date.</li>
-      <li><strong>Hint inventory and purchases</strong> — Number of hints held and whether you purchased "remove ads."</li>
-      <li><strong>Leaderboard scores</strong> — Cumulative seconds and solve count on daily / monthly leaderboards. Displayed publicly together with your nickname.</li>
-      <li><strong>Team and friend data</strong> — Team membership, daily team contribution scores, friend code, and friend relationships.</li>
-      <li><strong>Mission progress</strong> — Daily / weekly mission completion and reward-claim state.</li>
-      <li><strong>Push token</strong> — Firebase Cloud Messaging registration token (only while you keep push notifications enabled).</li>
-      <li><strong>App analytics and crash reports</strong> — Aggregate, anonymous data collected via Firebase Analytics / Crashlytics (device model, OS version, crash stack traces, etc.).</li>
-      <li><strong>Advertising data</strong> — Processed by Google AdMob (e.g., Advertising ID) when you have not purchased "remove ads."</li>
-    </ul>
-    <p><strong>Information we do NOT collect:</strong></p>
-    <ul>
-      <li>Name, national ID, passport number, or other identity information</li>
-      <li>Email address, phone number, or physical address</li>
-      <li>Location (GPS) data</li>
-      <li>Contacts, photos, camera, microphone, or health data</li>
-    </ul>
-
-    <h2>3. How We Use Your Information</h2>
-    <ul>
-      <li>Sync puzzle progress across devices and restore it after reinstall (when a linked account is available)</li>
-      <li>Provide daily / monthly leaderboards, team rankings, and friend features</li>
-      <li>Track mission completion, grant rewards, and deliver push notifications</li>
-      <li>Process and restore in-app purchases (hints, remove ads)</li>
-      <li>Improve app quality (crash analysis, feature-usage aggregation)</li>
-      <li>Prevent abuse (fraudulent-score blocking, response to inappropriate-nickname reports)</li>
-    </ul>
-
-    <h2>4. Third-Party Services &amp; Data Sharing</h2>
-    <p>The App uses the following third-party services, each governed by its own privacy policy:</p>
-    <ul>
-      <li><strong>Firebase (Google LLC)</strong> — Anonymous Authentication, Cloud Firestore (data storage), Cloud Messaging (push), Analytics, Crashlytics</li>
-      <li><strong>Google AdMob</strong> — Banner and interstitial ads for users who have not purchased "remove ads"</li>
-      <li><strong>Google Play Billing / Apple In-App Purchase</strong> — In-app purchase processing and receipt validation</li>
-    </ul>
-    <p>We do not sell personally identifiable information to third parties. Your nickname and leaderboard scores are visible to other players by the public-leaderboard nature of the feature.</p>
-
-    <h2>5. Data Retention &amp; Deletion</h2>
-    <ul>
-      <li>In-app progress is stored locally (Hive) on the device and in the Firestore <code>users/{anonymousId}</code> document.</li>
-      <li>Uninstalling the App removes local data. The server document may remain orphaned because the anonymous ID is not recoverable after reinstall.</li>
-      <li>Daily leaderboard buckets stop being displayed after the day ends; monthly leaderboards rotate by month.</li>
-      <li>Anonymous analytics collected by Firebase Analytics / Crashlytics follow Google's default retention (up to 14 months).</li>
-      <li>To request deletion of your server-side data, email us at the address below with your anonymous ID or nickname.</li>
-    </ul>
-
-    <h2>6. Permissions</h2>
-    <ul>
-      <li><strong>Network</strong> — Used for Firebase sync, ad delivery, and in-app purchase processing.</li>
-      <li><strong>Notifications</strong> — Used for mission and daily-event reminders. You can disable these at any time in system or in-app settings.</li>
-    </ul>
-    <p>The App does not request access to camera, microphone, location, contacts, or photos.</p>
-
-    <h2>7. Children's Privacy</h2>
-    <p>The App is not directed at children under 13 (U.S. COPPA) or under 14 (Republic of Korea). We do not knowingly collect personal information from children in these age groups. If we learn that such information was collected without the required consent of a legal guardian, we will delete it promptly.</p>
-
-    <h2>8. Your Rights</h2>
-    <ul>
-      <li>You can view and change your nickname, push notification preference, and ads-removed status from the in-app settings.</li>
-      <li>You may request access, correction, or deletion of your data. Server-side deletion requests are processed within 30 business days of contacting us.</li>
-      <li>Users in the Republic of Korea may also file complaints with the Personal Information Protection Commission (privacy.go.kr) or the Korea Internet &amp; Security Agency (privacy.kisa.or.kr).</li>
-    </ul>
-
-    <h2>9. Changes to This Policy</h2>
-    <p>If this policy changes, we will provide notice through an in-app message or by updating this page. Continued use of the App after an update constitutes acceptance of the updated policy.</p>
-
-    <h2>10. Contact</h2>
-    <div class="contact-box">
-      <p>For questions about this policy or for access / deletion requests, please contact:</p>
-      <p>Email: <a href="mailto:support@bluetag.co.kr">support@bluetag.co.kr</a></p>
-    </div>
-
-    <p class="updated">Effective: April 24, 2026 &nbsp;|&nbsp; Last updated: April 24, 2026</p>
-  </div>
-</div>
-</div>
-
-<script>
-  function setLang(lang) {
-    document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
-    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
-    document.querySelector('[data-lang="' + lang + '"]').classList.add('active');
-    event.target.classList.add('active');
-  }
-</script>
+  <script>
+    (function () {
+      var sw = document.getElementById('switch');
+      sw.addEventListener('click', function (e) {
+        var a = e.target.closest('a[data-lang]');
+        if (!a) return;
+        var lang = a.dataset.lang;
+        sw.querySelectorAll('a').forEach(function (n) { n.classList.toggle('on', n.dataset.lang === lang); });
+        document.querySelectorAll('section.lang').forEach(function (n) { n.classList.toggle('on', n.dataset.lang === lang); });
+      });
+      // If hash present (#ko / #en), jump to that lang on load.
+      var h = (location.hash || '').replace('#', '');
+      if (h === 'ko' || h === 'en') sw.querySelector('a[data-lang="' + h + '"]').click();
+      // Otherwise auto-select KO if browser prefers Korean.
+      else if ((navigator.language || '').toLowerCase().startsWith('ko')) {
+        sw.querySelector('a[data-lang="ko"]').click();
+      }
+    })();
+  </script>
 </body>
 </html>
